@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1 - Suma</title>
+</head>
+<body>
+    <a href="index.html">← Volver al menú</a>
+    <h2>Ejercicio 1: Suma de dos números</h2>
+    <p><strong>Enunciado:</strong> Sumar dos números definidos en el código y mostrar el resultado.</p>
+    
+    <div id="resultado">
+        La suma de 15 + 8 es: <span id="suma-valor"></span>
+    </div>
+
+    <script>
+        const num1 = 15;
+        const num2 = 8;
+        const suma = num1 + num2;
+        
+        document.getElementById('suma-valor').innerText = suma;
+    </script>
+</body>
+</html>

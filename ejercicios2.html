@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2 - Par o Impar</title>
+</head>
+<body>
+    <a href="index.html">← Volver al menú</a>
+    <h2>Ejercicio 2: Verificar si un número es par o impar</h2>
+    <p><strong>Enunciado:</strong> Evaluar si un número es par o impar.</p>
+    
+    <div id="resultado">
+        El número 12 es: <strong id="paridad-resultado"></strong>
+    </div>
+
+    <script>
+        const numero = 12;
+        let resultado = "";
+
+        if (numero % 2 === 0) {
+            resultado = "Par";
+        } else {
+            resultado = "Impar";
+        }
+
+        document.getElementById('paridad-resultado').innerText = resultado;
+    </script>
+</body>
+</html>

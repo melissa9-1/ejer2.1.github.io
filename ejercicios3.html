@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 3 - Promedio</title>
+</head>
+<body>
+    <a href="index.html">← Volver al menú</a>
+    <h2>Ejercicio 3: Calcular el promedio de tres notas</h2>
+    <p><strong>Enunciado:</strong> Calcular el promedio de las notas 14, 16 y 18.</p>
+    
+    <div>
+        <p>Las notas son 14, 16 y 18.</p>
+        <p>El promedio es: <strong id="promedio-resultado"></strong></p>
+    </div>
+
+    <script>
+        const nota1 = 14;
+        const nota2 = 16;
+        const nota3 = 18;
+        
+        const promedio = (nota1 + nota2 + nota3) / 3;
+
+        document.getElementById('promedio-resultado').innerText = promedio.toFixed(2);
+    </script>
+</body>
+</html>
